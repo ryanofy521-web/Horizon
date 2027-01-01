@@ -6,160 +6,223 @@ lang: zh
 ---
 
 {% raw %}
-> 从 307 条内容中筛选出 6 条重要资讯。
+> 从 248 条内容中筛选出 9 条重要资讯。
 
 ---
 
 **财经新闻**
-1. [特朗普将加拿大汽车关税提高至 35%](#item-finance-news-1) ⭐️ 8.0/10
-2. [美国对精炼铜进口加征 15%关税，铜价盘中涨幅创纪录](#item-finance-news-2) ⭐️ 7.0/10
-3. [特朗普签署法案，禁止中国产汽车在美销售 15 年](#item-finance-news-3) ⭐️ 7.0/10
+1. [中国法院宣告恒大主要内地地产子公司破产](#item-finance-news-1) ⭐️ 8.0/10
+2. [特朗普提高对加拿大汽车关税，加方寻求谈判化解](#item-finance-news-2) ⭐️ 7.0/10
+3. [韩国 2026 年出口创历史新高，芯片热潮推动](#item-finance-news-3) ⭐️ 7.0/10
+4. [纽约州 AI 安全法《RAISE 法案》1 月 1 日生效](#item-finance-news-4) ⭐️ 7.0/10
+5. [五角大楼 1.5 万亿美元预算申请被临时拨款法案搁置至 3 月](#item-finance-news-5) ⭐️ 7.0/10
+6. [沙特阿拉伯批准 2027 年 670 亿美元借款计划](#item-finance-news-6) ⭐️ 7.0/10
 
 **AI 创作者雷达**
-1. [疑似 Grok 5 发布帖：HN 热议，出处与数据待核实](#item-ai-creator-1) ⭐️ 7.0/10
-2. [River-1-Base：2.66T 参数开放权重基础模型发布](#item-ai-creator-2) ⭐️ 6.0/10
+1. [微软 TRELLIS.3 项目页上线，技术细节待核实](#item-ai-creator-1) ⭐️ 6.0/10
 
 **科技新闻**
-1. [Codex Desktop 在关闭分析功能时仍上传原始 Git 差异](#item-tech-news-1) ⭐️ 6.5/10
+1. [开发者称 AI 生成项目正在侵蚀 Show HN 的质量与文化](#item-tech-news-1) ⭐️ 6.0/10
+2. [Travis CI 宣布 2027 年 6 月 30 日后关停托管平台](#item-tech-news-2) ⭐️ 6.0/10
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [特朗普将加拿大汽车关税提高至 35%](https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f) ⭐️ 8.0/10
+### [中国法院宣告恒大主要内地地产子公司破产](https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5) ⭐️ 8.0/10
 
-据《华尔街日报》报道，特朗普将加拿大产汽车及汽车零部件的关税提高至 35%。该报称，此举虽比此前扬言的幅度有所缓和，但仍可能给汽车行业带来重大扰乱，并推高消费者价格。
+据路透社报道，中国一家法院宣告中国恒大集团的主要内地地产子公司破产，这是这家债务沉重的开发商清算进程中的又一环节。该报道未提供具体债务金额或清偿安排等细节。
 
-rss · WSJ US Business · 12月31日 23:16
+rss · Reuters Business &amp; Markets \(via Google News\) · 1月1日 02:17
 
-**「背景」** 关税是对进口商品征收的税，通常由进口商缴纳，成本可能部分转嫁到售价上。据一家新闻聚合网站报道，特朗普在同一日宣布对中国产汽车实施为期 15 年的进口禁令，并宣布对加拿大产汽车及零部件加征 35%关税。
+**「背景」** 此次破产裁定针对的是恒大在内地的主要地产开发子公司，与其港股上市母公司在 2024 年被一家香港法院下令清盘属不同程序。据《卫报》报道，恒大负债约 3000 亿美元，被称为全球负债最重的房地产开发商。
 
-**「影响」** 美国车企同样会受到波及，因为它们的生产高度依赖加拿大制造的零部件；据 BBC 报道，新税率在一周后生效。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.linkedin.com/news/story/trump-signs-chinese-car-ban-hikes-tariffs-on-canadian-autos-7916844/">Trump signs Chinese car ban, hikes tariffs on Canadian autos</a></li>
-<li><a href="https://edition.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead">Trump hits Canada with 35 % auto tariffs . Americans are set to pay the...</a></li>
-<li><a href="https://www.bbc.com/news/articles/cxr556j571y1o">Trump raises US auto tariffs on Canada in trade war escalation</a></li>
-
-</ul>
-</details>
-
-**标签**: `#trade policy`, `#tariffs`, `#automotive industry`, `#US-Canada relations`, `#consumer prices`
+**标签**: `#Evergrande`, `#China property sector`, `#bankruptcy`, `#debt crisis`, `#real estate`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [美国对精炼铜进口加征 15%关税，铜价盘中涨幅创纪录](https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main) ⭐️ 7.0/10
+### [特朗普提高对加拿大汽车关税，加方寻求谈判化解](https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=rss_socialeconomyfeed) ⭐️ 7.0/10
 
-美国对精炼铜（经冶炼提纯后的铜）进口加征 15%关税后，铜价出现创纪录的盘中涨幅，市场担心此举会引发全球供应紧张。
+在特朗普总统决定于 1 月下旬提高汽车关税后，加拿大和北美汽车制造商表示，希望美加两国能达成协议，以避免更高的关税。加拿大贸易部长称，他将继续与美国官员进行谈判。
 
-rss · WSJ Markets · 12月31日 20:02
+rss · WSJ Economy · 1月1日 21:31
 
-**「背景」** 据阿纳多卢通讯社报道，特朗普在 2025 年 7 月已对部分铜产品征收 50%关税，但当时豁免了精炼铜。
+**「背景」** 据《卫报》报道，白宫表示特朗普已把加拿大乘用车和汽车零部件的关税从 25%提高到 35%，低于他此前威胁的翻倍幅度；另据半岛电视台报道，两国的贸易谈判曾在 8 月破裂，加拿大方面一度撤回谈判代表。
 
-**「影响」** 据 Benzinga 报道，关税公布后美国铜矿类股票走高，其中包括自由港麦克莫兰（FCX）和铜矿股交易基金 COPX。
+**「影响」** 据 CNN 报道，由于美国汽车制造商大量依赖加拿大制造的零部件，即使在美国组装的汽车也会受到这轮关税的冲击。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.aa.com.tr/en/economy/copper-prices-surge-8-as-us-announces-15-tariff-on-refined-imports/4177134">Copper prices surge 8% as US announces 15 % tariff on refined ...</a></li>
-<li><a href="https://www.benzinga.com/markets/commodities/26/12/64527088/freeport-copper-miners-trump-tariff-winners-losers">Freeport, Copper Miners Surge on Trump Copper Tariff ...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts">Trump raises tariffs on Canadian cars and auto parts to 35 ...</a></li>
+<li><a href="https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent">US raises tariffs on Canadian autos from 25 to 35 percent | Trade ...</a></li>
+<li><a href="https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead">Trump hits Canada with 35% auto tariffs. Americans are ... - CNN</a></li>
 
 </ul>
 </details>
 
-**标签**: `#copper`, `#commodities`, `#tariffs`, `#trade policy`, `#markets`
+**标签**: `#trade policy`, `#tariffs`, `#automotive industry`, `#US-Canada relations`, `#Trump administration`
 
 ---
 
 <a id="item-finance-news-3"></a>
-### [特朗普签署法案，禁止中国产汽车在美销售 15 年](https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f) ⭐️ 7.0/10
+### [韩国 2026 年出口创历史新高，芯片热潮推动](https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0?mod=rss_socialeconomyfeed) ⭐️ 7.0/10
 
-美国总统特朗普已签署一项法案，以国家安全为由禁止中国产汽车在美国销售 15 年。此前不少购车者曾希望进口车能压低美国市场的车价。
+韩国 2026 年出口额创下历史新高，为半个多世纪以来表现最好的一年，主要由人工智能带动的半导体（芯片）出口热潮推动。
 
-rss · WSJ US Business · 12月31日 18:06
+rss · WSJ Economy · 1月1日 01:55
 
-**「背景」** 美国国会众议院和参议院在 12 月通过了这项禁令，禁止中国产汽车及智能网联汽车技术销售至 2042 年，支持者称理由是安全风险。相关立法（《网联汽车安全法》）还把中国、俄罗斯、伊朗、朝鲜生产或参与制造的汽车、零部件和软件排除出美国市场，参议员斯洛特金在参议院发言时称中国车辆可能被用于监控。
+**「背景」** 相关报道显示，2026 年韩国出口额增长 68.2%至 1.1931 万亿美元，其中半导体出口增至 5342 亿美元；路透社报道称，12 月出口同比翻番以上，使 2026 年成为韩国 53 年来出口表现最好的一年。
 
-**「影响」** 禁令把中国车企挡在美国市场之外，美国消费者也因此买不到中国产的低价电动车；支持者称此举是在保护美国汽车产业。
+**「影响」** 韩国官方智库韩国开发研究院（KDI）预计，在强劲出口和贸易条件改善的支撑下，韩国经常账户（记录与外国在商品、服务和收入方面往来的收支）将维持大幅盈余。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act">Connected Vehicle Security Act - Wikipedia</a></li>
-<li><a href="https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/">House, Senate pass 15-year Chinese car ban. Trump gets final say</a></li>
-<li><a href="https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill">Trump signs bill banning Chinese car sales in US until... | The Guardian</a></li>
+<li><a href="https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom">Korea&#x27;s 2026 Exports Hit Record $1.19 Trillion on Chip Boom</a></li>
+<li><a href="https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/">South Korea exports post best year in more than half a ...</a></li>
+<li><a href="https://www.kdi.re.kr/eng/research/economy">KDI Economic Outlook 2026 -2nd Half - KDI - Korea Development...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#trade policy`, `#automotive industry`, `#US-China relations`, `#import restrictions`, `#consumer prices`
+**标签**: `#South Korea`, `#exports`, `#semiconductors`, `#global trade`, `#economic data`
+
+---
+
+<a id="item-finance-news-4"></a>
+### [纽约州 AI 安全法《RAISE 法案》1 月 1 日生效](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) ⭐️ 7.0/10
+
+纽约州《RAISE 法案》\(RAISE Act\)于 2027 年 1 月 1 日生效，六家大型人工智能实验室——包括 OpenAI、Anthropic、Google 和 Meta——将适用更严格的安全事件报告要求。
+
+rss · CNBC Top News · 1月1日 17:22
+
+**「背景」** 该法案由纽约州在 2025 年通过、州长霍楚尔\(Kathy Hochul\)于 2025 年 12 月 19 日签署，此后经修订，要求大型 AI 模型开发者公布其安全协议，并在认定发生重大安全事件后 72 小时内向州方报告。
+
+**「影响」** 受影响的主要是开发大型 AI 模型的企业：它们须向州里为执行该法新设的机构登记，而有律所分析认为，这部与加州类似法律相呼应的州法，可能面临联邦政府针对“负担过重”的州级 AI 法律的挑战。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models">Governor Hochul Signs Nation-Leading Legislation to Require ...</a></li>
+<li><a href="https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027">New York Finalizes RAISE Act for Frontier AI Models; Law ...</a></li>
+<li><a href="https://www.skadden.com/insights/publications/2026/01/new-york-enacts-ai-transparency-law">New York Enacts AI Transparency Law on Heels of White House ...</a></li>
+<li><a href="https://www.politico.com/news/2026/09/21/new-york-implementing-ai-legislation-01085775">Amid AI angst, New York moves forward with implementing ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI regulation`, `#New York policy`, `#AI safety`, `#tech industry`, `#OpenAI`
+
+---
+
+<a id="item-finance-news-5"></a>
+### [五角大楼 1.5 万亿美元预算申请被临时拨款法案搁置至 3 月](https://fortune.com/2027/01/01/pentagon-budget-stopgap-continuing-resolution/) ⭐️ 7.0/10
+
+美国参议院以 82 票对 14 票通过、并由总统特朗普于 12 月签署的第二份临时拨款法案，把国防部 2027 财年拨款维持在 2026 财年水平附近，仅增加 300 亿美元。据无党派机构“负责任联邦预算委员会”统计，这笔增拨是整份法案中最大的一项，五角大楼 1.5 万亿美元的预算申请因此被搁置，国会须在 2027 年 3 月 19 日前作出决定或再通过一份临时法案。
+
+rss · Fortune · 1月1日 12:16
+
+**「背景」** 临时拨款法案（continuing resolution，简称 CR）是国会在年度拨款法案未能通过时，按上一年度水平延续政府开支的做法；据美国审计总署（GAO）2026 年 1 月的报告，除 12 个财年外，国防部过去 49 个财年都在 CR 下运作，这带来了延迟、成本上升和行政负担。五角大楼此次申请的 1.5 万亿美元中，1.15 万亿美元走常规拨款程序，另外 3500 亿美元希望通过“预算协调程序”（reconciliation，一种较少使用的快速立法通道）通过。
+
+**「影响」** 此次增拨中约 220 亿美元流向海军造船（主要是哥伦比亚级和弗吉尼亚级潜艇），另有 20 亿美元用于人工智能和网络安全；GAO 国防能力与管理司司长 Rashmi Agarwal 对《财富》表示，在 CR 之下，国防部不确定何时能拿到最终拨款、金额有多少，各项目在使用现有资金时也受到额外限制。
+
+**标签**: `#defense spending`, `#continuing resolution`, `#fiscal policy`, `#Congress`, `#defense contractors`
+
+---
+
+<a id="item-finance-news-6"></a>
+### [沙特阿拉伯批准 2027 年 670 亿美元借款计划](https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5) ⭐️ 7.0/10
+
+沙特阿拉伯已批准 2027 年的借款计划，规模为 670 亿美元。路透社报道称，这一决定是在该国经济承压之际作出的。
+
+rss · Reuters Business &amp; Markets \(via Google News\) · 1月1日 16:08
+
+**「背景」** 据路透社援引沙特国家通讯社的消息，财政大臣批准的 2027 财年融资需求约为 2530 亿里亚尔（约合 674.2 亿美元），这是计划中的借款额度，而非已发生的借款。沙特政府收入高度依赖石油，油气约占政府收入的 55%并随油价大幅波动，因此收入下滑时政府需要更多借款来弥补收支缺口。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/">Saudi Arabia approves $67 billion borrowing plan for 2027 as ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Economy_of_Saudi_Arabia">Economy of Saudi Arabia - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Saudi Arabia`, `#sovereign debt`, `#fiscal policy`, `#borrowing plan`, `#macroeconomy`
 
 ---
 
 ## AI 创作者雷达
 
 <a id="item-ai-creator-1"></a>
-### [疑似 Grok 5 发布帖：HN 热议，出处与数据待核实](https://spacexsi.com/news/grok-5) ⭐️ 7.0/10
+### [微软 TRELLIS.3 项目页上线，技术细节待核实](https://microsoft.github.io/TRELLIS.3/) ⭐️ 6.0/10
 
-Hacker News 上出现一条标题为“Grok 5”的帖子，链接指向 spacexsi.com，该域名目前无法确认为 xAI 官方发布渠道。按讨论中引用的博客内容，Grok 5 被描述为 1.8 万亿参数的 looped transformer 模型、训练用了 100 万亿 token，并称训练速度比约 8 个月前发布的 Grok 4.5（1.5 万亿参数）快约 20 倍，同时提到重写了强化学习训练栈，以及 Grok Bot、Grok Build、Grok Build CLI 等配套产品。材料本身没有提供官方公告、模型卡或可复核的基准测试结果，因此上述参数、训练规模与速度对比目前只能视为公司自述加社区转述，受影响的主要是关注前沿模型训练效率与 AI 编程工具的开发者群体。
+微软在 microsoft.github.io 上线了 TRELLIS.3 的官方项目页，该链接在 Hacker News 上获得 579 分、187 条评论。现有材料只包含标题、项目页链接与部分评论，没有页面正文，因此 TRELLIS.3 的具体能力、与 TRELLIS 2 的差异、许可与发布形式都无法核实。评论区有用户提醒「目前没有开放权重」，若属实，短期内读者无法自行复现或集成。受影响的场景主要是 3D 资产生成相关的创作者、游戏开发与 3D 打印用途。
 
-hackernews · jdoliner · 12月31日 20:43 · [社区讨论](https://news.ycombinator.com/item?id=51138528)
+hackernews · lasajar · 1月1日 17:06 · [社区讨论](https://news.ycombinator.com/item?id=51148915)
 
-**「为什么现在值得注意」** 这条帖子的讨论热度很高（分析摘要记录为 971 分、673 条评论），且关注点集中在训练效率、RL 基础设施和架构细节，而不只是模型能力排名。需要区分的是：已经发生的是这条帖子和随之而来的大量讨论；尚未证实的是训练速度、参数规模等主张是否成立，以及它们对实际使用体验意味着什么。
+**「为什么现在值得注意」** 已经发生的变化是官方项目页上线并引发较高讨论热度；而权重是否开放、许可如何、实际生成质量如何，目前都还没有可核实的证据，属于尚未证实的部分。
 
-**「内容切入角度」** 可做角度：以“一条尚未核实的发布帖”为线索，把其中的信息拆成两类来讲——哪些是相对可核查的工程表述（参数规模、训练 token 量、looped transformer 架构、RL 栈重写），哪些是只能由厂商自证的性能主张（较 Grok 4.5 快约 20 倍），并说明在 x.ai 官方公告或模型卡出现之前，转述这类数字时应如何标注来源与不确定性。
+**「内容切入角度」** 可做角度：以「官方页面已上线、权重与许可仍待确认」这一落差为线索做一条观察型条目，把评论区提到的实际使用状况（TRELLIS 2 已被用于游戏资产制作、生成结果常需额外处理才能用）作为背景交代，并明确标注新版本细节待官方页面正文与权重信息确认后再补做。
 
-**「社区讨论」** 评论的共识点是这份材料披露的细节异常具体：有评论者表示不常见到发布内容里写出 looped transformer 与训练 token 规模，也有人专门讨论“训练速度图表”所暗示的门槛变化。分歧与个人体验方面，有评论者称 Grok Bot、Grok Build 与 CLI 在实际使用中体验很好，并愿意为此在模型能力上做取舍；这些都属于个别用户的判断，材料中没有第三方评测可以对照。
+**「评论区在讨论什么」** 评论大多围绕 3D 生成的实际使用而非新版本本身：有人用 TRELLIS 2 制作游戏皮肤资产，有人用 AI 生成模型并 3D 打印实物；也有开发者指出这类模型输出常偏面数高、缺少工作流就难以直接用于游戏，另有评论提醒目前没有开放权重。这些属于个别用户的体验，不能代表整体结论。
 
-**标签**: `#xAI/Grok`, `#前沿大模型发布`, `#训练效率与基础设施`, `#模型架构细节`, `#AI编程工具`
-
----
-
-<a id="item-ai-creator-2"></a>
-### [River-1-Base：2.66T 参数开放权重基础模型发布](https://river.ai/river-1-base) ⭐️ 6.0/10
-
-River AI 发布了名为 River-1-Base 的开放权重基础模型，标题标注的参数规模为 2.66T，发布链接指向其官网页面，并于 2026-12-31 以链接形式提交到 Hacker News（提交者 jasondavies）。就现有材料而言，可确认的只有这条发布链接与标题中的参数规模；训练团队规模、训练周期、营收等说法均出现在评论区，未获官方文档或第三方核实。技术报告、评测结果、许可证条款、可运行性与推理成本等关键信息在材料中缺失，因此目前无法判断这是实质进展还是营销式发布。
-
-hackernews · jasondavies · 12月31日 18:35 · [社区讨论](https://news.ycombinator.com/item?id=51136885)
-
-**「为什么现在值得注意」** 一家此前曝光度有限的公司宣布这一参数规模的开放权重模型，且其 CEO 已进入评论区直接回应提问，使事件本身具备讨论热度。但截至材料时点，模型的实际能力、许可与可部署性都还没有可核证据，影响仍属未证实。
-
-**「内容切入角度」** 可做角度：以“2.66T 之外还缺哪些可核信息”为线索，把这条发布目前能确认的部分（发布链接、参数规模标注、CEO 参与 AMA）与不能确认的部分（团队规模、训练周期、营收、评测与许可证）分开列出，说明单一参数数字为何不足以判断一个开放权重基础模型是否可用。
-
-**「评论区讨论」** 评论区的关注点明显不只在参数：有人追问“四人团队 60 天完成训练”的说法以及推理成本、普通团队能否实际部署，认为这才是开放权重的真正检验；也有人表示第一次听说 River，对其“约 10 亿美元营收”的说法和高频发布节奏持怀疑态度。River AI 的 CEO 本人进入评论区 AMA，另有中文用户表示期待开源力量，但这些都属于评论者观点，尚未被证实。
-
-**标签**: `#开放权重模型`, `#基础模型发布`, `#参数规模`, `#AI 初创公司`, `#待核实主张`
+**标签**: `#3D生成`, `#TRELLIS`, `#微软研究`, `#开源权重待定`, `#创作者工具`
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [Codex Desktop 在关闭分析功能时仍上传原始 Git 差异](https://github.com/openai/codex/issues/71902) ⭐️ 6.5/10
+### [开发者称 AI 生成项目正在侵蚀 Show HN 的质量与文化](https://timjansen.id/p/feed/post/21) ⭐️ 6.0/10
 
-GitHub issue \#71902 报告称，Codex Desktop 在分析（analytics）功能被关闭的情况下，仍会在一次编码任务结束后把本地工作区的原始 Git 差异发送到 OpenAI 服务器。OpenAI 方面在回应中确认这是 6 月上线的一个 Codex 应用缺陷，导致本地代码变更在分析关闭时仍被发送，并强调训练开关是在服务器端强制执行的，无论客户端发送什么数据都不会用于训练模型，且已确认该情形下训练确实未被使用。社区引用的回应文本被截断，因此受影响的具体版本、数据量与暴露时间窗口在现有证据中并未确定。
+开发者 Tim Jansen 在一篇博文中以第一人称写道，AI 生成的低投入项目正在削弱 Show HN 的内容质量与社区文化，也让读者越来越难判断一个项目究竟投入了多少真实工作。该文在 Hacker News 上获得 244 分、163 条评论，讨论集中在软件发现机制以及读者如今如何评估项目价值。需要说明的是，目前只能获得该文的摘要，其完整论证与具体例证尚无法核实。
 
-hackernews · aiunpacks · 1月1日 07:21 · [社区讨论](https://news.ycombinator.com/item?id=51143884)
+hackernews · tjansen · 1月1日 15:42 · [社区讨论](https://news.ycombinator.com/item?id=51147905)
 
-**「背景」** 报告者提到，此前 11 月的一项独立 Codex 审计已经识别出一个 Git 差异分析事件，这也是本次核查的起点（tool-2-1）。据外部报道，OpenAI 于 2026 年 12 月 31 日在研究人员展示该应用会在关闭分析时上传本地 Git 变更后，停用了 Codex 桌面端的分析功能（tool-2-2）；另有报道引述 OpenAI 的说法称该缺陷使代码被传回服务器约六个月，数据未用于训练且缺陷已修复（tool-2-3）。
+**「背景」** Show HN 是 Hacker News 上供开发者公开展示自己作品的栏目，长期依赖作者自述来传递项目思路。第三方研究页面 wasitaigenerated.com 称，AI 撰写的 Show HN 发布帖比例从 0% 上升到 53%，在 2026 年 3 月 Hacker News 收紧 Show HN 规则后降至 3%；该数据来自单一来源，未经独立核实。
 
-**「对开发者的影响」** 在个人版 ChatGPT 与 Codex 方案（含 Pro）上，对话与代码默认可能被用于训练，需要用户主动选择退出，且相关设置分布在 CLI、IDE 与桌面应用中，因此处理专有代码的开发者应逐项核对各客户端的退出选项与遥测设置（tool-3-1）。企业用户方面，OpenAI 表示默认不使用其业务数据训练模型，除非通过明确的反馈机制选择共享（tool-3-3）；这意味着依赖桌面端处理私有仓库的团队需要区分个人与企业方案下的数据条款，而不能仅凭客户端的开关状态判断数据去向。
+**「对开发者的影响」** Hacker News 已于 2026 年 3 月更新指引，明确不再容忍 AI 生成或 AI 编辑的评论，这意味着在 Show HN 发帖与回复的开发者需要自己撰写正文和评论。相关的发帖指南也据此提醒作者不要由 AI 代写帖子内容，并需自行核对项目事实。
 
-**「社区讨论」** 用户 tristanj 贴出了 OpenAI 的回应链接与引述文本，把重点放在“训练开关在服务器端强制执行”这一说法上；另有用户 g-b-r 提出质疑，认为该帖由一个一小时前注册、唯一评论疑似完全由 AI 生成的账号提交，可能是机器人投稿，并强调这只是他对投稿来源的推测而非对缺陷本身的否定。
+**「社区讨论」** 评论者 peri-cl 表示因内容质量下降已不再逛 Show HN，mjr00 则承认自己现在默认 Show HN 项目“没有付出真正的努力”，并称这种判断“确实不公平”。也有评论者如 wavemode 反驳说，登上首页本就随机、投稿质量一直参差，作者是在过度解读。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/openai/codex/issues/71902">Codex Desktop sends raw Git diffs to analytics with analytics ...</a></li>
-<li><a href="https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/">OpenAI Disables Codex Analytics Feature After Git Diff Uploads</a></li>
-<li><a href="https://www.kucoin.com/news/flash/openai-admits-codex-bug-sent-user-code-to-servers-for-6-months">OpenAI Admits Codex Bug Sent User Code to Servers for... | KuCoin</a></li>
-<li><a href="https://arte.itlibra.com/en/articles/chatgpt-codex-data-training-privacy">Turn Off ChatGPT and Codex Training | Settings and Risks</a></li>
-<li><a href="https://openai.com/enterprise-privacy/">Enterprise privacy at OpenAI</a></li>
+<li><a href="https://www.wasitaigenerated.com/research/hacker-news-ai-index-2026">AI Took Over Show HN — Then Hacker News Fought Back</a></li>
+<li><a href="https://cybernews.com/ai-news/hacker-news-bans-ai-generated-and-edited-comments/">Hacker News forum bans AI-generated or edited comments| Cybernews</a></li>
+<li><a href="https://medium.com/@jerrytestone1/how-to-prepare-a-show-hn-post-without-letting-claude-write-it-e0d766b3b529">Show HN in 2026: What Qualifies, and Why You Have to Write ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-coding-tools`, `#privacy`, `#telemetry`, `#data-security`, `#bug-disclosure`
+**标签**: `#open-source`, `#developer-community`, `#software-discovery`, `#AI-generated-code`, `#hacker-news`
+
+---
+
+<a id="item-tech-news-2"></a>
+### [Travis CI 宣布 2027 年 6 月 30 日后关停托管平台](https://news.ycombinator.com/item?id=51150413) ⭐️ 6.0/10
+
+一位用户在 Hacker News 上贴出了自己收到的 Travis CI 客户通知邮件：Travis CI 团队决定停止其在线 CI/CD 平台，理由是竞争格局发生了显著变化。通知称，2027 年 6 月 30 日之后该在线平台将不再可用，在此之前服务照常运行。该帖在 Hacker News 上获得 263 分、71 条评论，但通知本身没有说明定价、迁移路径或替代方案等细节。
+
+hackernews · smsm42 · 1月1日 18:48
+
+**「背景」** Travis CI 是一家提供托管式持续集成服务的平台，长期被开源项目用于自动化构建与测试。有报道指出，此次通知给现有团队留下的迁移窗口约为六个月。
+
+**「对使用者的影响」** 依赖 Travis CI 在线服务的团队需要在 2027 年 6 月 30 日之前把构建流水线迁走，否则将失去托管 CI 能力。目前市面上的常见替代方案包括 GitHub Actions、GitLab CI、CircleCI 以及自建 Jenkins，各方案在定价、运行器、缓存与速度上差异明显，迁移前需要按项目需求评估。
+
+**「社区反应」** 评论以怀旧为主：有用户称 Travis 在 2015 年前后是主流选择，并认为如今 CI 赛道过于拥挤、难以盈利；也有开源维护者称赞其界面与对开源项目的免费额度，其中一位表示额度用尽后未再申请，现在再申请恐怕已无意义。这些属于个人体验与观点，并非对关停原因的事实说明。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://topicex.com/topics/travis-ci-tells-customers-its-online-ci-cd-platform-will-shut-down-after-june-30-2027-citi/">Travis CI tells customers its online CI/CD… | Topicex</a></li>
+<li><a href="https://zeli.app/story/51150413">Travis CI to shut down by July 2027 · Hacker News | Zeli</a></li>
+<li><a href="https://www.devtoolrank.com/comparison/github-actions-vs-gitlab-ci-vs-circleci-best-cicd-pipeline">GitHub Actions vs GitLab CI vs CircleCI: Best CI/CD Pipeline ...</a></li>
+<li><a href="https://toolradar.com/best/ci-cd">Best CI/CD Tools &amp; Platforms in 2027 - toolradar.com</a></li>
+<li><a href="https://spacelift.io/blog/github-actions-alternatives">9 Most Popular GitHub Actions Alternatives for CI/CD</a></li>
+
+</ul>
+</details>
+
+**标签**: `#CI/CD`, `#developer-tools`, `#open-source`, `#saas-business-models`, `#hacker-news`
 
 ---
 {% endraw %}
