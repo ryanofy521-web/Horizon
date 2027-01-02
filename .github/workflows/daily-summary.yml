@@ -1,10 +1,8 @@
 name: Daily Horizon Summary
 
 on:
-  schedule:
-    # GitHub scheduled workflows use UTC. 20:00 UTC is 04:00 Asia/Shanghai;
-    # this intentionally runs early to offset the observed schedule delay.
-    - cron: '0 23 * * *'
+  # GitHub schedule disabled 2027-01-02: unreliable on this fork (missed/late runs).
+  # Muse triggers this workflow daily at 07:05 Asia/Shanghai instead.
   workflow_dispatch:      # Allow manual trigger
 
 jobs:
